@@ -42,7 +42,7 @@ The code for contact page:
 
 Teams contact information is displayed here:
 
-
+![](https://github.com/Prathyushanomula/lab2/blob/master/documentation/img15.PNG)
 
 4.)User Interface
 
