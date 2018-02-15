@@ -38,11 +38,11 @@ The code for contact page:
 
 ![](https://github.com/Prathyushanomula/lab2/blob/master/source/img8.PNG)
 
-
+![](https://github.com/Prathyushanomula/lab2/blob/master/source/img9.PNG)
 
 Teams contact information is displayed here:
 
-![](https://github.com/Prathyushanomula/lab2/blob/master/documentation/Screenshot%20(52).png)
+
 
 4.)User Interface
 
