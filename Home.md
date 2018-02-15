@@ -6,6 +6,8 @@ a.) & b.)Creating login to the application using the social login by using any o
 
 ![](https://github.com/Prathyushanomula/lab2/blob/master/documentation/img11.PNG)
 
+![](https://github.com/Prathyushanomula/lab2/blob/master/documentation/img12.PNG)
+
 ![](https://github.com/Prathyushanomula/lab2/blob/master/documentation/Screenshot%20(44).png)
 
 ![](https://github.com/Prathyushanomula/lab2/blob/master/documentation/Screenshot%20(45).png)
