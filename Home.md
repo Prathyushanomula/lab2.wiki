@@ -26,9 +26,9 @@ This page is the mashup page used by the web services watson and edamam
 
 The following is the description of the project idea in the about page:
 
-![](https://github.com/Prathyushanomula/lab2/blob/master/source/Screenshot%20(62).png)
+![](https://github.com/Prathyushanomula/lab2/blob/master/source/img6.PNG)
 
-![](https://github.com/Prathyushanomula/lab2/blob/master/source/Screenshot%20(63).png)
+
 
 ![](https://github.com/Prathyushanomula/lab2/blob/master/documentation/Screenshot%20(51).png)
 
