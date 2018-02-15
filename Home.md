@@ -22,3 +22,5 @@ This page is the mashup page used by the web services
 
 3.)About Page
 ![](https://github.com/Prathyushanomula/lab2/blob/master/source/Screenshot%20(62).png)
+
+![](https://github.com/Prathyushanomula/lab2/blob/master/source/Screenshot%20(63).png)
