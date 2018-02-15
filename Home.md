@@ -30,15 +30,15 @@ The following is the description of the project idea in the about page:
 
 ![](https://github.com/Prathyushanomula/lab2/blob/master/source/img7.PNG)
 
-
+![](https://github.com/Prathyushanomula/lab2/blob/master/documentation/img14.PNG)
 
 Contact Page
 
 The code for contact page:
 
-![](https://github.com/Prathyushanomula/lab2/blob/master/source/Screenshot%20(64).png)
 
-![](https://github.com/Prathyushanomula/lab2/blob/master/source/Screenshot%20(65).png)
+
+
 
 Teams contact information is displayed here:
 
