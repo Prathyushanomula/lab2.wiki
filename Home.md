@@ -4,6 +4,8 @@
 
 a.) & b.)Creating login to the application using the social login by using any of the OAuth2.0 service from the social networking service and using HTML5 local storage to store login/register details of users.
 
+![](https://github.com/Prathyushanomula/lab2/blob/master/documentation/img10.PNG)
+
 ![](https://github.com/Prathyushanomula/lab2/blob/master/documentation/Screenshot%20(44).png)
 
 ![](https://github.com/Prathyushanomula/lab2/blob/master/documentation/Screenshot%20(45).png)
