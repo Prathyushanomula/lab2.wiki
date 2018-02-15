@@ -11,3 +11,5 @@ Welcome to the lab2 wiki!
 
 2.)Home Page
 ![](https://github.com/Prathyushanomula/lab2/blob/master/source/Screenshot%20(60).png)
+
+![](https://github.com/Prathyushanomula/lab2/blob/master/source/Screenshot%20(60).png)
