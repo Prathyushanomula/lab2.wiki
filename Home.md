@@ -20,7 +20,7 @@ Logging through facebook:
 
 This page is the mashup page used by the web services watson and edamam
 
-![](https://github.com/Prathyushanomula/lab2/blob/master/documentation/Screenshot%20(55).png)
+![](https://github.com/Prathyushanomula/lab2/blob/master/documentation/img16.PNG)
 
 3.)About Page
 
