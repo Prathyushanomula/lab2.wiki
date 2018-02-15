@@ -30,6 +30,8 @@ The following is the description of the project idea in the about page:
 
 ![](https://github.com/Prathyushanomula/lab2/blob/master/source/img7.PNG)
 
+The following is the overview of the project:
+
 ![](https://github.com/Prathyushanomula/lab2/blob/master/documentation/img14.PNG)
 
 Contact Page
