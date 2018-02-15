@@ -16,7 +16,7 @@ Logging through facebook:
 
 ![](https://github.com/Prathyushanomula/lab2/blob/master/source/img4.PNG)
 
-
+![](https://github.com/Prathyushanomula/lab2/blob/master/source/img5.PNG)
 
 This page is the mashup page used by the web services watson and edamam
 
