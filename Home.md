@@ -33,3 +33,7 @@ Contact Page
 ![](https://github.com/Prathyushanomula/lab2/blob/master/source/Screenshot%20(65).png)
 
 ![](https://github.com/Prathyushanomula/lab2/blob/master/documentation/Screenshot%20(52).png)
+
+4.)User Interface
+
+Making all the pages look aesthetic using css3 or jquery
