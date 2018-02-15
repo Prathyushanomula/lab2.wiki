@@ -19,3 +19,6 @@ Welcome to the lab2 wiki!
 This page is the mashup page used by the web services
 
 ![](https://github.com/Prathyushanomula/lab2/blob/master/documentation/Screenshot%20(55).png)
+
+3.)About Page
+![](https://github.com/Prathyushanomula/lab2/blob/master/source/Screenshot%20(62).png)
