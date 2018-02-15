@@ -8,3 +8,6 @@ Welcome to the lab2 wiki!
 ![](https://github.com/Prathyushanomula/lab2/blob/master/documentation/Screenshot%20(46).png)
 
 ![](https://github.com/Prathyushanomula/lab2/blob/master/documentation/Screenshot%20(47).png)
+
+2.)Home Page
+![](https://github.com/Prathyushanomula/lab2/blob/master/source/Screenshot%20(60).png)
