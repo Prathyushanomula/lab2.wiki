@@ -26,3 +26,6 @@ This page is the mashup page used by the web services
 ![](https://github.com/Prathyushanomula/lab2/blob/master/source/Screenshot%20(63).png)
 
 ![](https://github.com/Prathyushanomula/lab2/blob/master/documentation/Screenshot%20(51).png)
+
+Contact Page
+![](https://github.com/Prathyushanomula/lab2/blob/master/source/Screenshot%20(64).png)
